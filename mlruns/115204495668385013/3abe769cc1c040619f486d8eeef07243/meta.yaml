@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/code/Python/MLOPS-Experiments-Mlflow/mlruns/115204495668385013/3abe769cc1c040619f486d8eeef07243/artifacts
+end_time: 1774967532392
+entry_point_name: ''
+experiment_id: '115204495668385013'
+lifecycle_stage: active
+run_id: 3abe769cc1c040619f486d8eeef07243
+run_name: merciful-sloth-817
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774967515804
+status: 3
+tags: []
+user_id: Pragyan Kumar

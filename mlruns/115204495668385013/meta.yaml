@@ -1,0 +1,7 @@
+artifact_location: file:///D:/code/Python/MLOPS-Experiments-Mlflow/mlruns/115204495668385013
+creation_time: 1774967515496
+experiment_id: '115204495668385013'
+last_update_time: 1774967515496
+lifecycle_stage: active
+name: breast-cancer-rf-hp
+workspace: default
