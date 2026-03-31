@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/322491824445891609/792e32653f134ac0bb1fd455d5f21a9c/artifacts
+end_time: 1774281401441
+entry_point_name: ''
+experiment_id: '322491824445891609'
+lifecycle_stage: active
+run_id: 792e32653f134ac0bb1fd455d5f21a9c
+run_name: magnificent-fox-113
+run_uuid: 792e32653f134ac0bb1fd455d5f21a9c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774281394390
+status: 4
+tags: []
+user_id: Pragyan Kumar

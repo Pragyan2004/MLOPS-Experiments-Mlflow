@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/322491824445891609/fbaf783e136940d49326e349fda5c9df/artifacts
+end_time: 1774360706811
+entry_point_name: ''
+experiment_id: '322491824445891609'
+lifecycle_stage: active
+run_id: fbaf783e136940d49326e349fda5c9df
+run_name: enthused-carp-511
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774360705403
+status: 4
+tags: []
+user_id: Pragyan Kumar

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/322491824445891609/d12d4c4220a044c2974ab6ddbbd8e719/artifacts
+end_time: 1774360735321
+entry_point_name: ''
+experiment_id: '322491824445891609'
+lifecycle_stage: active
+run_id: d12d4c4220a044c2974ab6ddbbd8e719
+run_name: orderly-hen-982
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774360734968
+status: 4
+tags: []
+user_id: Pragyan Kumar
